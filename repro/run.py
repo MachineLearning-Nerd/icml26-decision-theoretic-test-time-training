@@ -26,6 +26,8 @@ def main() -> None:
         from repro.claim2 import run
     elif target == "claim5":
         from repro.claim5 import run
+    elif target == "claim6":
+        from repro.claim6 import run
     else:
         raise ValueError(f"Unknown reproduction target: {target}")
     result = run(CONFIG)

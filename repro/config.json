@@ -1,50 +1,38 @@
 {
-  "target": "claim5",
+  "target": "claim6",
   "seed": 26061569,
   "pilot_seed": 26061568,
-  "bootstrap_seed": 26061570,
+  "random_control_seed": 26061571,
+  "bootstrap_seed": 26061572,
+  "permutation_seed": 26061573,
   "threads": 8,
-  "test_tasks": 2000,
+  "test_tasks": 500,
   "pilot_tasks": 20,
+  "random_repeats": 5,
   "bootstrap_replicates": 10000,
-  "candidate_horizons": {
-    "start": 0,
-    "stop": 30
-  },
+  "permutation_replicates": 50000,
+  "fixed_horizon": 8,
+  "budgets": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
   "step_scale_candidates": [
     0.05,
     0.1,
     0.2
   ],
-  "layer_sets": {
-    "all6": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
-    "last4": [
-      2,
-      3,
-      4,
-      5
-    ]
-  },
+  "candidate_layers": [
+    2,
+    3,
+    4,
+    5
+  ],
   "model_id": "distilbert/distilgpt2",
   "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
   "paper_revision": "arXiv:2606.15569v1",
-  "paper_anchor": "Section 9 Experiment 1 and Appendix I.1-I.5",
-  "reported_targets": {
-    "mse_icl": 0.0747,
-    "mse_t8": 0.0734,
-    "mse_mle_sigma": 0.0719,
-    "mean_t_mle_sigma": 11.2
-  },
-  "reported_standard_errors": {
-    "mse_icl": 0.0031,
-    "mse_t8": 0.0029,
-    "mse_mle_sigma": 0.0029
-  }
+  "paper_anchor": "Section 9 Experiment 2, Figure 1b-c, Appendix I.1-I.5"
 }
