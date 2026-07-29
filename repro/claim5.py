@@ -533,6 +533,20 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
         digest.update(canonical.encode("utf-8") + b"\n")
         rows.append(row)
         print(f"CLAIM5_TASK_JSON={canonical}", flush=True)
+        if task_index < int(
+            config.get("advance_test_rng_through_random_controls_first_tasks", 0)
+        ):
+            # Reproduce the disclosed valid task stream: its NumPy generator
+            # was also advanced by five random 48-head selections at every
+            # Experiment 2 budget during the first 500 shared tasks.  These
+            # selections are discarded and do not affect any evaluated metric.
+            for budget in config["disclosed_random_budgets"]:
+                for _ in range(int(config["disclosed_random_repeats"])):
+                    test_rng.choice(
+                        48,
+                        size=int(budget),
+                        replace=False,
+                    )
         if (task_index + 1) % 10 == 0:
             print(
                 "CLAIM5_PROGRESS="
@@ -574,6 +588,12 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
             "model_revision": config["model_revision"],
             "test_tasks": total_tasks,
             "pilot_tasks": int(config["pilot_tasks"]),
+            "test_rng_advanced_through_random_controls_first_tasks": int(
+                config.get(
+                    "advance_test_rng_through_random_controls_first_tasks",
+                    0,
+                )
+            ),
             "task_rows_sha256": digest.hexdigest(),
         },
         "ambiguity_audit": {
