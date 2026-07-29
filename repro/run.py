@@ -28,6 +28,8 @@ def main() -> None:
         from repro.claim5 import run
     elif target == "claim6":
         from repro.claim6 import run
+    elif target == "release":
+        from repro.release import run
     else:
         raise ValueError(f"Unknown reproduction target: {target}")
     result = run(CONFIG)
@@ -38,6 +40,8 @@ def main() -> None:
     print("EVIDENCE_JSON_BEGIN", flush=True)
     print(json.dumps(result, indent=2, sort_keys=True), flush=True)
     print("EVIDENCE_JSON_END", flush=True)
+    if target == "release" and not result["release_ready"]:
+        raise SystemExit("Release verification failed")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "title": "Decision-Theoretic View of Test-Time Training (RZ7UHTHmfn)",
+  "emoji": "🎯",
+  "space_id": "DineshAI/RZ7UHTHmfn",
+  "paper": null,
+  "tags": [
+    "icml2026-repro",
+    "paper-RZ7UHTHmfn"
+  ],
+  "updated_at": "2026-07-28T17:21:48+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Decision-Theoretic View of Test-Time Training (RZ7UHTHmfn)",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "overview",
+        "title": "overview",
+        "file": "pages/overview/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-5-full-scale-falsification",
+        "title": "Claim 5: full-scale falsification",
+        "file": "pages/claim-5-full-scale-falsification/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-6-full-scale-falsification",
+        "title": "Claim 6: full-scale falsification",
+        "file": "pages/claim-6-full-scale-falsification/page.md",
+        "children": []
+      },
+      {
+        "slug": "preservation-and-reproducibility",
+        "title": "Preservation and reproducibility",
+        "file": "pages/preservation-and-reproducibility/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 421,
+  "revision": "1785259308176663310"
+}

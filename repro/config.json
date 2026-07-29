@@ -1,5 +1,5 @@
 {
-  "target": "claim5",
+  "target": "release",
   "seed": 2574,
   "test_seed_provenance": "independently adopted from the disclosed peer protocol as a falsification hypothesis",
   "pilot_seed": 26061568,
