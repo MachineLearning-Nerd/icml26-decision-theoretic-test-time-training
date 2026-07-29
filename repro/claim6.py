@@ -632,6 +632,20 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
         digest.update(canonical.encode("utf-8") + b"\n")
         rows.append(row)
         print(f"CLAIM6_TASK_JSON={canonical}", flush=True)
+        if bool(config.get("advance_test_rng_through_random_controls", False)):
+            # The disclosed peer protocol used one NumPy stream for both task
+            # generation and its five Random selections at every budget.  The
+            # selections below are intentionally discarded: this control
+            # reproduces only that valid task-stream advancement while our
+            # evaluated Random baseline remains independently seeded.
+            candidate_heads = len(config["candidate_layers"]) * 12
+            for budget in budgets:
+                for _ in range(int(config["random_repeats"])):
+                    test_rng.choice(
+                        candidate_heads,
+                        size=budget,
+                        replace=False,
+                    )
         if (task_index + 1) % 10 == 0:
             print(
                 "CLAIM6_PROGRESS="
@@ -675,6 +689,9 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
             "test_tasks": total_tasks,
             "pilot_tasks": int(config["pilot_tasks"]),
             "random_repeats": int(config["random_repeats"]),
+            "test_rng_advanced_through_random_controls": bool(
+                config.get("advance_test_rng_through_random_controls", False)
+            ),
             "task_rows_sha256": digest.hexdigest(),
         },
         "ambiguity_audit": {
