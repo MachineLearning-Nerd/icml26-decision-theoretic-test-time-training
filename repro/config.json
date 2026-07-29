@@ -1,6 +1,7 @@
 {
   "target": "claim6",
-  "seed": 26061569,
+  "seed": 2574,
+  "test_seed_provenance": "independently adopted from the disclosed peer protocol as a falsification hypothesis",
   "pilot_seed": 26061568,
   "random_control_seed": 26061571,
   "bootstrap_seed": 26061572,
