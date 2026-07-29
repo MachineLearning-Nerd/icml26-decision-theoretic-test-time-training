@@ -1,0 +1,14 @@
+{
+  "target": "claim2",
+  "seed": 26061569,
+  "threads": 1,
+  "monte_carlo_trials": 50000,
+  "batch_size": 1000,
+  "delta": 0.05,
+  "candidate_horizons": {
+    "start": 0,
+    "stop": 30
+  },
+  "paper_revision": "arXiv:2606.15569v1",
+  "paper_anchor": "Theorem 7.2 and Appendix E.5"
+}
