@@ -170,11 +170,11 @@ The two Claim 5 runs consumed 70m50s total wall time on HF `cpu-upgrade`. The
 three Claim 6 runs consumed 35m10s. Each used eight CPU threads; no accelerator
 was allocated.
 
-- [Claim 5 full 2,000-task reproduction](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/tree/orx/claim-5-full-2000-task-reproduction)
-- [Claim 6 full six-budget reproduction](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/tree/orx/claim-6-full-500-task-six-budget-reproduction)
-- [Claim 6 disclosed-seed confirmation](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/tree/orx/claim-6-disclosed-seed-confirmation)
-- [Claim 6 single-stream RNG control](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/tree/orx/claim-6-single-stream-rng-control)
-- [Claim 5 disclosed-stream confirmation](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/tree/orx/claim-5-disclosed-stream-confirmation)
+- [Claim 5 full 2,000-task reproduction](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/tree/audit/c5-full-scale)
+- [Claim 6 full six-budget reproduction](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/tree/audit/c6-full-scale)
+- [Claim 6 disclosed-seed confirmation](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/tree/audit/c6-disclosed-seed)
+- [Claim 6 single-stream RNG control](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/tree/audit/c6-single-stream-rng)
+- [Claim 5 disclosed-stream confirmation](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/tree/audit/c5-disclosed-stream)
 
 ## Assessment
 

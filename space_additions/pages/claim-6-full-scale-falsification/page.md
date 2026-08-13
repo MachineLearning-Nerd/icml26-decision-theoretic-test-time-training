@@ -58,8 +58,8 @@ Exact OpenResearch command on every experiment branch:
 python -m pip install -r requirements.txt && python -m repro.run
 ```
 
-- [Implementation](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/blob/main/repro/claim6.py)
-- [Deterministic cumulative verifier](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/blob/main/repro/release.py)
+- [Implementation](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/blob/main/repro/claim6.py)
+- [Deterministic cumulative verifier](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/blob/main/repro/release.py)
 - [Single-stream summary](evidence/summaries/claim6_seed2574_single_stream.json)
 - [Single-stream raw task rows](evidence/raw/claim6_seed2574_single_stream.jsonl.gz)
 - [Separated-RNG seed 2574 summary](evidence/summaries/claim6_seed2574_separated_rng.json)
