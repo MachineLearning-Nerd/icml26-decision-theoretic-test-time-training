@@ -54,8 +54,8 @@ The full runs used Hugging Face `cpu-upgrade`, Python 3.12.13, NumPy 2.3.1,
 PyTorch 2.7.1+cpu, Transformers 5.14.1, and
 `distilbert/distilgpt2@2290a62682d06624634c1f46a6ad5be0f47f38aa`.
 
-- [Implementation](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/blob/main/repro/claim5.py)
-- [Deterministic cumulative verifier](https://github.com/MachineLearning-Nerd/icml26-repro-RZ7UHTHmfn-a-decision-theoretic-view-of-test-time-training-when-how-far-and-which-direc/blob/main/repro/release.py)
+- [Implementation](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/blob/main/repro/claim5.py)
+- [Deterministic cumulative verifier](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training/blob/main/repro/release.py)
 - [Seed 26061569 summary](evidence/summaries/claim5_seed26061569.json)
 - [Seed 26061569 raw task rows](evidence/raw/claim5_seed26061569.jsonl.gz)
 - [Disclosed-stream summary](evidence/summaries/claim5_seed2574_disclosed_stream.json)
