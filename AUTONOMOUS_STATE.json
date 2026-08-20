@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-decision-theoretic-test-time-training",
+  "paper": "arXiv:2606.15569v1",
+  "phase": "documentation_and_attribution_normalization",
+  "overall_status": "PARTIAL_C1_C2_C3_C4_HISTORICAL_PROTECTED_C5_C6_FALSIFIED_HISTORICAL_SCORE_6_OF_12_NO_CURRENT_SCORE",
+  "branch_count_expected": 10,
+  "reachable_commit_count_expected": 21,
+  "canonical_identity": "MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>",
+  "historical_score": "6/12",
+  "current_score_claim": false,
+  "publication_allowed": false,
+  "official_author_endorsement": false,
+  "recovery_bundle": {
+    "path": "/tmp/icml-ttt-before-normalization.LGWMum/icml-ttt-before-normalization.bundle",
+    "sha256": "f9bfb524f54bf4a497615e36153059b98d025f58cb121f5ed7a7fe3bb90d0816"
+  },
+  "next_action": "Rewrite all reachable commit metadata, publish documentation, force-update the ten descriptive heads, and verify from a fresh clone."
+}

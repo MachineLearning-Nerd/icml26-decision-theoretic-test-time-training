@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "claim_statuses": {
+    "C1": "HISTORICAL_PROTECTED",
+    "C2": "HISTORICAL_PROTECTED",
+    "C3": "HISTORICAL_PROTECTED",
+    "C4": "HISTORICAL_PROTECTED",
+    "C5": "FALSIFIED_SCOPED",
+    "C6": "FALSIFIED_SCOPED"
+  },
+  "historical_external_result": {
+    "score": "6/12",
+    "space": "DineshAI/RZ7UHTHmfn",
+    "revision": "c3590049f276fb97143e1fa008cd872e2848b4fe",
+    "current_score_claim": false,
+    "interpretation": "Protected provenance only; the missing original verifier is not rerun."
+  },
+  "publication": {
+    "publication_allowed": false,
+    "author_endorsement_claimed": false,
+    "current_score_claim": false
+  },
+  "scientific_verifier": {
+    "path": "space/verifiers/verify_falsifications.py",
+    "expected_release_ready": true
+  }
+}

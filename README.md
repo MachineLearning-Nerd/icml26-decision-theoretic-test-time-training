@@ -4,6 +4,11 @@ Independent reproduction and falsification audit for [“A Decision-Theoretic Vi
 
 The repository is published as [`icml26-decision-theoretic-test-time-training`](https://github.com/MachineLearning-Nerd/icml26-decision-theoretic-test-time-training).
 
+> **Audit status:** `PARTIAL_C1_C2_C3_C4_HISTORICAL_PROTECTED_C5_C6_FALSIFIED_HISTORICAL_SCORE_6_OF_12_NO_CURRENT_SCORE`.
+> Claims 1–4 retain the protected historical record; Claim 5 is falsified in the released full-scale audit, and Claim 6 is falsified only for its exact “consistently” quantifier. The current repository does not claim a new judge score, author endorsement, or publication readiness.
+
+The claim ledger is expanded in [`CLAIM_EVIDENCE.md`](CLAIM_EVIDENCE.md), the source boundary in [`SOURCE_AUDIT.md`](SOURCE_AUDIT.md), the environment in [`ENVIRONMENT.md`](ENVIRONMENT.md), and the machine-readable verdicts in [`claims.json`](claims.json) and [`reproduction_verdicts.json`](reproduction_verdicts.json). [`verify_final.py`](verify_final.py) checks the published branch set, attribution, documentation manifest, and cumulative scientific verifier.
+
 ## What the paper does
 
 The paper studies test-time training (TTT) as implicit Bayesian inference in the kernel regime. It asks three practical questions:
@@ -57,7 +62,7 @@ python -m marimo edit notebooks/falsification_campaign.py
 | [`evidence/`](evidence/) | Compressed task-level JSONL and summary files with declared digests |
 | [`reports/falsification-campaign/`](reports/falsification-campaign/) | Illustrated report, figures, experiment lineage, and assessment |
 | [`space/`](space/) | Evaluator-facing pages, evidence, protected baseline, and release package |
-| [`space_additions/`](space_additions/) | Additive target pages staged for the Space |
+| [`space/`](space/) | Evaluator-facing pages, protected baseline, evidence, and additive target pages |
 | [`notebooks/`](notebooks/) | Self-contained Marimo tutorial |
 | [`tools/`](tools/) | Evidence extraction, report-figure, and Space-candidate tooling |
 
@@ -105,4 +110,4 @@ Thank you to Tomoya Wakayama for developing a decision-theoretic view of test-ti
 
 ## Maintenance attribution
 
-Repository documentation, branch naming, audit notes, and maintenance commits in this collection are attributed to **MachineLearning-Nerd**. Scientific authorship and ownership of the paper’s ideas remain with the paper’s author.
+Repository documentation, branch naming, audit notes, and maintenance commits in this collection are attributed to **MachineLearning-Nerd**. Scientific authorship and ownership of the paper’s ideas remain with the paper’s author. The canonical maintenance identity is `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>`.

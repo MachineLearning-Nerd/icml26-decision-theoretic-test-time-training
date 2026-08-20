@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-decision-theoretic-test-time-training",
+  "overall_status": "PARTIAL_C1_C2_C3_C4_HISTORICAL_PROTECTED_C5_C6_FALSIFIED_HISTORICAL_SCORE_6_OF_12_NO_CURRENT_SCORE",
+  "paper": {
+    "title": "A Decision-Theoretic View of Test-Time Training: When, How Far, and Which Directions to Adapt",
+    "author": "Tomoya Wakayama",
+    "arxiv": "2606.15569",
+    "revision": "v1",
+    "url": "https://arxiv.org/abs/2606.15569"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "status": "HISTORICAL_PROTECTED",
+      "paper_surface": "Theorem 5.2",
+      "production": "Protected Gaussian-process verifier compares a closed-form Bayes gap with Monte Carlo estimates and checks improvement over ICL.",
+      "evidence": ["space/protected/c3590049f276fb97143e1fa008cd872e2848b4fe/", "space/pages/overview/page.md"],
+      "boundary": "Historical record preserved; original executable and dependencies are absent."
+    },
+    {
+      "id": "C2",
+      "status": "HISTORICAL_PROTECTED",
+      "paper_surface": "Theorem 7.2",
+      "production": "Protected Gaussian-process benchmark compares evidence-selected horizons across clean and noisy regimes; current code documents a PAC-Bayes scope audit.",
+      "evidence": ["repro/claim2.py", "space/protected/c3590049f276fb97143e1fa008cd872e2848b4fe/"],
+      "boundary": "Historical verified record retained; no fresh claim-level score substitutes for it."
+    },
+    {
+      "id": "C3",
+      "status": "HISTORICAL_PROTECTED",
+      "paper_surface": "Propositions 6.1–6.2",
+      "production": "Protected verifier checks a finite optimal horizon, subsequent overfitting, and a clean/noisy shift in the best horizon.",
+      "evidence": ["space/protected/c3590049f276fb97143e1fa008cd872e2848b4fe/"],
+      "boundary": "Historical record retained; original executable unavailable."
+    },
+    {
+      "id": "C4",
+      "status": "HISTORICAL_PROTECTED",
+      "paper_surface": "Table 1",
+      "production": "Protected mixed-SNR population compares mean query MSE for ICL, fixed T=8, and evidence-selected T.",
+      "evidence": ["space/protected/c3590049f276fb97143e1fa008cd872e2848b4fe/"],
+      "boundary": "Historical record retained; original executable unavailable."
+    },
+    {
+      "id": "C5",
+      "status": "FALSIFIED_SCOPED",
+      "paper_surface": "Section 9 Experiment 1",
+      "production": "Independent pilot selects the layer/scale variant, then paired task-level MSE is compared across ICL, fixed T=8, and evidence-selected adaptation on 2,000 tasks.",
+      "evidence": ["repro/claim5.py", "evidence/summaries/claim5_seed26061569.json", "evidence/raw/claim5_seed26061569.jsonl.gz", "evidence/summaries/claim5_seed2574_disclosed_stream.json", "evidence/raw/claim5_seed2574_disclosed_stream.jsonl.gz"],
+      "result": "Primary seed 26061569: evidence minus fixed MSE +0.0024147, bootstrap 95% interval [+0.0007339,+0.0041119]."
+    },
+    {
+      "id": "C6",
+      "status": "FALSIFIED_SCOPED",
+      "paper_surface": "Section 9 Experiment 2",
+      "production": "Scores 48 Value heads across budgets 1, 2, 4, 8, 16, and 32, with task-seed, separated-RNG, and disclosed single-stream controls.",
+      "evidence": ["repro/claim6.py", "evidence/summaries/claim6_seed26061569_separated_rng.json", "evidence/summaries/claim6_seed2574_single_stream.json", "evidence/raw/claim6_seed2574_single_stream.jsonl.gz"],
+      "result": "Disclosed single-stream control has query losses/ties at budgets 2, 4, 8, 16, and 32, with significant losses at 8, 16, and 32; Trace-TopK wins prompt fit at all six budgets."
+    }
+  ],
+  "historical_external_result": {
+    "score": "6/12",
+    "space": "DineshAI/RZ7UHTHmfn",
+    "revision": "c3590049f276fb97143e1fa008cd872e2848b4fe",
+    "current_score_claim": false
+  },
+  "publication": {
+    "publication_allowed": false,
+    "official_author_endorsement": false,
+    "author_endorsement_claimed": false
+  }
+}

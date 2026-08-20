@@ -29,5 +29,4 @@ This file records the transition from generated `orx/*` branch names to descript
 - Every clean branch must contain the same `README.md` and `branch-audit.md` documentation once published.
 - Historical `orx/*` names may appear here as old-name provenance, but should not remain as live GitHub branch names or links.
 - A protected historical result, diagnostic control, or sensitivity route must not be rewritten as a fresh `VERIFIED` or `FALSIFIED` claim without the corresponding evidence.
-- Maintenance commits are authored and committed as `MachineLearning-Nerd <37579156+MachineLearning-Nerd@users.noreply.github.com>`.
-
+- Maintenance commits are authored and committed as `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>`.

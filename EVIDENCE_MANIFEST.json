@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source": {
+    "arxiv": "2606.15569",
+    "revision": "v1",
+    "url": "https://arxiv.org/abs/2606.15569",
+    "author": "Tomoya Wakayama"
+  },
+  "required_paths": [
+    "README.md",
+    "branch-audit.md",
+    "STATUS.md",
+    "CLAIM_EVIDENCE.md",
+    "SOURCE_AUDIT.md",
+    "ENVIRONMENT.md",
+    "REPORT.md",
+    "AUTHOR_THANK_YOU.md",
+    "CITATION.cff",
+    "claims.json",
+    "reproduction_verdicts.json",
+    "AUTONOMOUS_STATE.json",
+    "verify_final.py",
+    "requirements.txt",
+    "repro/config.json",
+    "repro/claim2.py",
+    "repro/claim5.py",
+    "repro/claim6.py",
+    "space/verifiers/verify_falsifications.py",
+    "evidence/protected_space_manifest.json",
+    "evidence/raw/claim5_seed26061569.jsonl.gz",
+    "evidence/raw/claim5_seed2574_disclosed_stream.jsonl.gz",
+    "evidence/raw/claim6_seed26061569_separated_rng.jsonl.gz",
+    "evidence/raw/claim6_seed2574_separated_rng.jsonl.gz",
+    "evidence/raw/claim6_seed2574_single_stream.jsonl.gz"
+  ],
+  "artifacts": [
+    {"path": "evidence/raw/claim5_seed26061569.jsonl.gz", "canonical_row_sha256": "2a129e8ddc550589f25b5ce1c97271d2ce1a21b5ae47b6149e7ab56e812a8d92", "purpose": "Primary Claim 5 task rows; 2,000 tasks"},
+    {"path": "evidence/raw/claim5_seed2574_disclosed_stream.jsonl.gz", "canonical_row_sha256": "18517e1185600c5057f02ffa3652058bbec902a5525b8443b7eb3c4a7465e64b", "purpose": "Disclosed-stream Claim 5 task rows; 2,000 tasks"},
+    {"path": "evidence/raw/claim6_seed26061569_separated_rng.jsonl.gz", "canonical_row_sha256": "d817de5735ff870468b061d9849352128f3d1027d5ae8ede5bea2b17ce052c99", "purpose": "Primary Claim 6 task rows; 500 tasks"},
+    {"path": "evidence/raw/claim6_seed2574_separated_rng.jsonl.gz", "canonical_row_sha256": "27159f986992a4efba29baf9c570fbfa8ca734e0a7eb3c5489b55f7c4e22758c", "purpose": "Claim 6 task-seed control; 500 tasks"},
+    {"path": "evidence/raw/claim6_seed2574_single_stream.jsonl.gz", "canonical_row_sha256": "558df56b866478b3cb2b6cb0d357b6791342a8a425c3f2f72a27a4611708d000", "purpose": "Disclosed single-stream Claim 6 control; 500 tasks"}
+  ],
+  "protected_space": {
+    "space": "DineshAI/RZ7UHTHmfn",
+    "revision": "c3590049f276fb97143e1fa008cd872e2848b4fe",
+    "manifest": "evidence/protected_space_manifest.json"
+  }
+}
